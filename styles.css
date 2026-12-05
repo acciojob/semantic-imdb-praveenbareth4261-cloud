@@ -1,2 +1,36 @@
 
 /* Your CSS Code here. */
+body{
+	background-color: #f2f2f2;
+	font-family: read-write-plaintext-only;
+	margin: 0;
+	padding: 20px;
+}
+header{
+	background-color: #333;
+	color: white;
+	text-align: center;
+	padding: 20px;
+}
+nav{
+	background-color: #555;
+	padding: 15px;
+	text-align: center;
+}
+nav a{
+	color: white;
+	text-decoration: none;
+	margin: 15px;
+}
+section, aside{
+	background-color: white;
+	padding: 20px;
+	margin: 20px 0px;
+	border-radius: 8px;
+}
+footer{
+	background-color: #333;
+	color: white;
+	text-align: center;
+	padding: 15px;
+}
